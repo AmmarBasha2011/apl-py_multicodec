@@ -1,20 +1,20 @@
 {
-  "name": "py_multicodec",
-  "package": "py-multicodec",
-  "version": "1.0.0",
-  "title": "مكتبة py_multicodec — مكتبة multicodec للغة APL للغة APL",
-  "description": "مكتبة multicodec للغة APL. كلمات عربية للغة APL تلف حزمة multicodec.",
-  "entry": "py_multicodec_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-multicodec"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_multicodec"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_multicodec"
+ "name": "py_multicodec",
+ "package": "py-multicodec",
+ "version": "1.0.0",
+ "title": "مكتبة py_multicodec للغة APL",
+ "description": "مكتبة multicodec للغة APL. كلمات عربية للغة APL تلف حزمة multicodec.",
+ "entry": "py_multicodec_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-multicodec"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_multicodec"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_multicodec"
 }
